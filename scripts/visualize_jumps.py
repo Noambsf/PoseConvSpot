@@ -41,15 +41,11 @@ def load_jump_intervals(json_path):
 
 
 def kpts_to_bbox(kpts, img_w, img_h, pad_ratio=0.08):
-    """
-    Convertit un tableau (17, 2) de keypoints COCO en bounding box (x, y, w, h)
-    avec un léger padding. Retourne None si aucun keypoint valide n'est présent.
-    """
     kpts = np.asarray(kpts, dtype=np.float32)
     if kpts.ndim != 2 or kpts.shape[0] == 0:
         return None
 
-    # Filtre les points non détectés ((0, 0), hors image ou NaN/inf)
+    # Filter undetected kpts
     valid = (
         np.isfinite(kpts[:, 0]) & np.isfinite(kpts[:, 1]) &
         ~((kpts[:, 0] == 0) & (kpts[:, 1] == 0)) &
@@ -109,7 +105,7 @@ def main():
 
     cap = cv2.VideoCapture(args.video_fp)
     if not cap.isOpened():
-        print(f"[ERROR] Could not open video: {args.video_fp}")
+        print(f"Error: Could not open video: {args.video_fp}")
         return
 
     fps = cap.get(cv2.CAP_PROP_FPS) or joints_data.get("fps", 30)
@@ -159,7 +155,7 @@ def main():
 
     cap.release()
     writer.close()
-    print(f" Video saved to: {args.output_fp}")
+    print(f"Video saved to: {args.output_fp}")
 
 
 if __name__ == "__main__":
