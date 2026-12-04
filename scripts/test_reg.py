@@ -100,7 +100,7 @@ if __name__ == '__main__':
 
     classes = osp.join(args.events_dir, "class.txt")
 
-    # Hard coded with our dataset here, to be adapted if another dataset is used
+    # Hard coded with our "joints_wham" path here
     joints_dir = osp.join(args.dataset_root, args.split, "joints_wham")
     if args.split == "val" : 
         joints_dir = osp.join(args.dataset_root, "validation", "joints_wham")

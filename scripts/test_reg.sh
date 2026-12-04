@@ -2,19 +2,18 @@
 
 set -e
 
-data_path="/mnt/ssd1/noam/SportsJumpMotion/" # Data root dir (joints)
-model_path="output/reg/limbkpts_shared_head_gru/reg_model_best.pth"
+data_path="SportsJumpMotion/" # Joints data root dir
 gt_data_root="data" # GT annotations json file root dir
 dataset=sports_jump #_sz0.1
 events_dir="${gt_data_root}/${dataset}"
 
+model_path="ckpts/reg/limbkpts_full_dataset/reg_model_best.pth"
+
 clip_len=100
 test_stride=50
-device="cuda:0"
 split="test"
+device="cuda:0"
 
-
-model_path="output/reg/$model_name/reg_model_${type}.pth"
 results_fp="results/reg/teststr_${test_stride}_limbkpts.json"
 
 export PYTHONPATH=$PYTHONPATH:.
@@ -28,6 +27,5 @@ python -u scripts/test_reg.py --dataset_root $data_path --split $split --events_
 
 
 python map_eval/eval.py --pred_file $results_fp --gt_data_root $gt_data_root \
-               --split $split --dataset "$dataset" --threshold 0.35 --tolerances 1 2 3 4 #--nms_window 2
+               --split $split --dataset "$dataset" --threshold 0.35 --tolerances 1 2 3 4
 
-echo "Évaluation terminée."
