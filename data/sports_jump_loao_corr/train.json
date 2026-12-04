@@ -1,0 +1,4732 @@
+[
+    {
+        "video": "test/images/Basketball/basketball28/0",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 300,
+                "label": "jump"
+            },
+            {
+                "frame": 316,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 500
+    },
+    {
+        "video": "test/images/Basketball/basketball28/1",
+        "fps": 25,
+        "events": [],
+        "num_frames": 500
+    },
+    {
+        "video": "test/images/Basketball/basketball28/2",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 99,
+                "label": "jump"
+            },
+            {
+                "frame": 115,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 500
+    },
+    {
+        "video": "test/images/Basketball/basketball28/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 500
+    },
+    {
+        "video": "test/images/Basketball/basketball28/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 56,
+                "label": "jump"
+            },
+            {
+                "frame": 65,
+                "label": "landing"
+            },
+            {
+                "frame": 302,
+                "label": "jump"
+            },
+            {
+                "frame": 316,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 500
+    },
+    {
+        "video": "test/images/Basketball/basketball28/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 96,
+                "label": "jump"
+            },
+            {
+                "frame": 108,
+                "label": "landing"
+            },
+            {
+                "frame": 271,
+                "label": "jump"
+            },
+            {
+                "frame": 288,
+                "label": "landing"
+            },
+            {
+                "frame": 439,
+                "label": "jump"
+            },
+            {
+                "frame": 454,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 500
+    },
+    {
+        "video": "test/images/Basketball/basketball28/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 500
+    },
+    {
+        "video": "test/images/Basketball/basketball28/7",
+        "fps": 25,
+        "events": [],
+        "num_frames": 500
+    },
+    {
+        "video": "test/images/Basketball/basketball28/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 500
+    },
+    {
+        "video": "test/images/Basketball/basketball28/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 47,
+                "label": "jump"
+            },
+            {
+                "frame": 63,
+                "label": "landing"
+            },
+            {
+                "frame": 366,
+                "label": "jump"
+            },
+            {
+                "frame": 384,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 500
+    },
+    {
+        "video": "train/images/Basketball/basketball9/0",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 128,
+                "label": "jump"
+            },
+            {
+                "frame": 147,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 526
+    },
+    {
+        "video": "train/images/Basketball/basketball9/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 132,
+                "label": "jump"
+            },
+            {
+                "frame": 147,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 526
+    },
+    {
+        "video": "train/images/Basketball/basketball9/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 526
+    },
+    {
+        "video": "train/images/Basketball/basketball9/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 526
+    },
+    {
+        "video": "train/images/Basketball/basketball9/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 421,
+                "label": "jump"
+            },
+            {
+                "frame": 432,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 526
+    },
+    {
+        "video": "train/images/Basketball/basketball9/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 526
+    },
+    {
+        "video": "train/images/Basketball/basketball9/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 526
+    },
+    {
+        "video": "train/images/Basketball/basketball9/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 446,
+                "label": "jump"
+            },
+            {
+                "frame": 494,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 526
+    },
+    {
+        "video": "train/images/Basketball/basketball9/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 526
+    },
+    {
+        "video": "train/images/Basketball/basketball9/9",
+        "fps": 25,
+        "events": [],
+        "num_frames": 526
+    },
+    {
+        "video": "train/images/Basketball/basketball7/0",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 811,
+                "label": "jump"
+            },
+            {
+                "frame": 829,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 876
+    },
+    {
+        "video": "train/images/Basketball/basketball7/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 52,
+                "label": "jump"
+            },
+            {
+                "frame": 69,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 876
+    },
+    {
+        "video": "train/images/Basketball/basketball7/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 876
+    },
+    {
+        "video": "train/images/Basketball/basketball7/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 876
+    },
+    {
+        "video": "train/images/Basketball/basketball7/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 193,
+                "label": "jump"
+            },
+            {
+                "frame": 209,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 876
+    },
+    {
+        "video": "train/images/Basketball/basketball7/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 876
+    },
+    {
+        "video": "train/images/Basketball/basketball7/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 876
+    },
+    {
+        "video": "train/images/Basketball/basketball7/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 591,
+                "label": "jump"
+            },
+            {
+                "frame": 605,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 876
+    },
+    {
+        "video": "train/images/Basketball/basketball7/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 598,
+                "label": "jump"
+            },
+            {
+                "frame": 605,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 876
+    },
+    {
+        "video": "train/images/Basketball/basketball7/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 51,
+                "label": "jump"
+            },
+            {
+                "frame": 69,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 876
+    },
+    {
+        "video": "validation/images/Basketball/basketball33/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 165,
+                "label": "jump"
+            },
+            {
+                "frame": 178,
+                "label": "landing"
+            },
+            {
+                "frame": 1225,
+                "label": "jump"
+            },
+            {
+                "frame": 1237,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1576
+    },
+    {
+        "video": "validation/images/Basketball/basketball33/10",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 693,
+                "label": "jump"
+            },
+            {
+                "frame": 706,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1576
+    },
+    {
+        "video": "validation/images/Basketball/basketball33/2",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 733,
+                "label": "jump"
+            },
+            {
+                "frame": 747,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1576
+    },
+    {
+        "video": "validation/images/Basketball/basketball33/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 1513,
+                "label": "jump"
+            },
+            {
+                "frame": 1524,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1576
+    },
+    {
+        "video": "validation/images/Basketball/basketball33/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 206,
+                "label": "jump"
+            },
+            {
+                "frame": 221,
+                "label": "landing"
+            },
+            {
+                "frame": 690,
+                "label": "jump"
+            },
+            {
+                "frame": 702,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1576
+    },
+    {
+        "video": "validation/images/Basketball/basketball33/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1576
+    },
+    {
+        "video": "validation/images/Basketball/basketball33/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 164,
+                "label": "jump"
+            },
+            {
+                "frame": 176,
+                "label": "landing"
+            },
+            {
+                "frame": 729,
+                "label": "jump"
+            },
+            {
+                "frame": 740,
+                "label": "landing"
+            },
+            {
+                "frame": 964,
+                "label": "jump"
+            },
+            {
+                "frame": 980,
+                "label": "landing"
+            },
+            {
+                "frame": 1229,
+                "label": "jump"
+            },
+            {
+                "frame": 1239,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1576
+    },
+    {
+        "video": "validation/images/Basketball/basketball33/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 730,
+                "label": "jump"
+            },
+            {
+                "frame": 740,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1576
+    },
+    {
+        "video": "validation/images/Basketball/basketball33/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 1276,
+                "label": "jump"
+            },
+            {
+                "frame": 1292,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1576
+    },
+    {
+        "video": "validation/images/Basketball/basketball33/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 997,
+                "label": "jump"
+            },
+            {
+                "frame": 1012,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1576
+    },
+    {
+        "video": "train/images/Basketball/basketball52/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 923,
+                "label": "jump"
+            },
+            {
+                "frame": 936,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1051
+    },
+    {
+        "video": "train/images/Basketball/basketball52/10",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1051
+    },
+    {
+        "video": "train/images/Basketball/basketball52/2",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 284,
+                "label": "jump"
+            },
+            {
+                "frame": 298,
+                "label": "landing"
+            },
+            {
+                "frame": 875,
+                "label": "jump"
+            },
+            {
+                "frame": 892,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1051
+    },
+    {
+        "video": "train/images/Basketball/basketball52/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 874,
+                "label": "jump"
+            },
+            {
+                "frame": 883,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1051
+    },
+    {
+        "video": "train/images/Basketball/basketball52/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 284,
+                "label": "jump"
+            },
+            {
+                "frame": 296,
+                "label": "landing"
+            },
+            {
+                "frame": 550,
+                "label": "jump"
+            },
+            {
+                "frame": 562,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1051
+    },
+    {
+        "video": "train/images/Basketball/basketball52/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1051
+    },
+    {
+        "video": "train/images/Basketball/basketball52/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 245,
+                "label": "jump"
+            },
+            {
+                "frame": 260,
+                "label": "landing"
+            },
+            {
+                "frame": 845,
+                "label": "jump"
+            },
+            {
+                "frame": 854,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1051
+    },
+    {
+        "video": "train/images/Basketball/basketball52/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 288,
+                "label": "jump"
+            },
+            {
+                "frame": 300,
+                "label": "landing"
+            },
+            {
+                "frame": 547,
+                "label": "jump"
+            },
+            {
+                "frame": 560,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1051
+    },
+    {
+        "video": "train/images/Basketball/basketball52/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 247,
+                "label": "jump"
+            },
+            {
+                "frame": 259,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1051
+    },
+    {
+        "video": "train/images/Basketball/basketball52/9",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1051
+    },
+    {
+        "video": "validation/images/Basketball/basketball36/1",
+        "fps": 25,
+        "events": [],
+        "num_frames": 576
+    },
+    {
+        "video": "validation/images/Basketball/basketball36/10",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 151,
+                "label": "jump"
+            },
+            {
+                "frame": 167,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 576
+    },
+    {
+        "video": "validation/images/Basketball/basketball36/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 576
+    },
+    {
+        "video": "validation/images/Basketball/basketball36/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 501,
+                "label": "jump"
+            },
+            {
+                "frame": 516,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 576
+    },
+    {
+        "video": "validation/images/Basketball/basketball36/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 101,
+                "label": "jump"
+            },
+            {
+                "frame": 113,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 576
+    },
+    {
+        "video": "validation/images/Basketball/basketball36/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 576
+    },
+    {
+        "video": "validation/images/Basketball/basketball36/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 576
+    },
+    {
+        "video": "validation/images/Basketball/basketball36/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 63,
+                "label": "jump"
+            },
+            {
+                "frame": 70,
+                "label": "landing"
+            },
+            {
+                "frame": 152,
+                "label": "jump"
+            },
+            {
+                "frame": 162,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 576
+    },
+    {
+        "video": "validation/images/Basketball/basketball36/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 576
+    },
+    {
+        "video": "validation/images/Basketball/basketball36/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 152,
+                "label": "jump"
+            },
+            {
+                "frame": 166,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 576
+    },
+    {
+        "video": "test/images/Basketball/basketball29/0",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 24,
+                "label": "jump"
+            },
+            {
+                "frame": 38,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 620
+    },
+    {
+        "video": "test/images/Basketball/basketball29/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 24,
+                "label": "jump"
+            },
+            {
+                "frame": 43,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 620
+    },
+    {
+        "video": "test/images/Basketball/basketball29/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 620
+    },
+    {
+        "video": "test/images/Basketball/basketball29/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 620
+    },
+    {
+        "video": "test/images/Basketball/basketball29/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 620
+    },
+    {
+        "video": "test/images/Basketball/basketball29/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 563,
+                "label": "jump"
+            },
+            {
+                "frame": 576,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 620
+    },
+    {
+        "video": "test/images/Basketball/basketball29/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 620
+    },
+    {
+        "video": "test/images/Basketball/basketball29/7",
+        "fps": 25,
+        "events": [],
+        "num_frames": 620
+    },
+    {
+        "video": "test/images/Basketball/basketball29/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 620
+    },
+    {
+        "video": "test/images/Basketball/basketball29/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 5,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 620
+    },
+    {
+        "video": "train/images/Basketball/basketball54/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 504,
+                "label": "jump"
+            },
+            {
+                "frame": 515,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 925
+    },
+    {
+        "video": "train/images/Basketball/basketball54/10",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 698,
+                "label": "jump"
+            },
+            {
+                "frame": 713,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 925
+    },
+    {
+        "video": "train/images/Basketball/basketball54/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 925
+    },
+    {
+        "video": "train/images/Basketball/basketball54/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 740,
+                "label": "jump"
+            },
+            {
+                "frame": 757,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 925
+    },
+    {
+        "video": "train/images/Basketball/basketball54/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 742,
+                "label": "jump"
+            },
+            {
+                "frame": 758,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 925
+    },
+    {
+        "video": "train/images/Basketball/basketball54/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 501,
+                "label": "jump"
+            },
+            {
+                "frame": 515,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 925
+    },
+    {
+        "video": "train/images/Basketball/basketball54/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 925
+    },
+    {
+        "video": "train/images/Basketball/basketball54/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 547,
+                "label": "jump"
+            },
+            {
+                "frame": 558,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 925
+    },
+    {
+        "video": "train/images/Basketball/basketball54/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 554,
+                "label": "jump"
+            },
+            {
+                "frame": 561,
+                "label": "landing"
+            },
+            {
+                "frame": 741,
+                "label": "jump"
+            },
+            {
+                "frame": 758,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 925
+    },
+    {
+        "video": "train/images/Basketball/basketball54/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 697,
+                "label": "jump"
+            },
+            {
+                "frame": 713,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 925
+    },
+    {
+        "video": "test/images/Basketball/basketball46/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 1020,
+                "label": "jump"
+            },
+            {
+                "frame": 1028,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1075
+    },
+    {
+        "video": "test/images/Basketball/basketball46/10",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1075
+    },
+    {
+        "video": "test/images/Basketball/basketball46/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1075
+    },
+    {
+        "video": "test/images/Basketball/basketball46/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 760,
+                "label": "jump"
+            },
+            {
+                "frame": 773,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1075
+    },
+    {
+        "video": "test/images/Basketball/basketball46/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1075
+    },
+    {
+        "video": "test/images/Basketball/basketball46/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 757,
+                "label": "jump"
+            },
+            {
+                "frame": 772,
+                "label": "landing"
+            },
+            {
+                "frame": 1037,
+                "label": "jump"
+            },
+            {
+                "frame": 1048,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1075
+    },
+    {
+        "video": "test/images/Basketball/basketball46/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 753,
+                "label": "jump"
+            },
+            {
+                "frame": 773,
+                "label": "landing"
+            },
+            {
+                "frame": 1017,
+                "label": "jump"
+            },
+            {
+                "frame": 1033,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1075
+    },
+    {
+        "video": "test/images/Basketball/basketball46/7",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1075
+    },
+    {
+        "video": "test/images/Basketball/basketball46/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1075
+    },
+    {
+        "video": "test/images/Basketball/basketball46/9",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1075
+    },
+    {
+        "video": "train/images/Basketball/basketball58/1",
+        "fps": 25,
+        "events": [],
+        "num_frames": 621
+    },
+    {
+        "video": "train/images/Basketball/basketball58/10",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 498,
+                "label": "jump"
+            },
+            {
+                "frame": 513,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 621
+    },
+    {
+        "video": "train/images/Basketball/basketball58/2",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 496,
+                "label": "jump"
+            },
+            {
+                "frame": 509,
+                "label": "landing"
+            },
+            {
+                "frame": 529,
+                "label": "jump"
+            },
+            {
+                "frame": 550,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 621
+    },
+    {
+        "video": "train/images/Basketball/basketball58/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 621
+    },
+    {
+        "video": "train/images/Basketball/basketball58/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 530,
+                "label": "jump"
+            },
+            {
+                "frame": 544,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 621
+    },
+    {
+        "video": "train/images/Basketball/basketball58/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 535,
+                "label": "jump"
+            },
+            {
+                "frame": 544,
+                "label": "landing"
+            },
+            {
+                "frame": 552,
+                "label": "jump"
+            },
+            {
+                "frame": 563,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 621
+    },
+    {
+        "video": "train/images/Basketball/basketball58/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 621
+    },
+    {
+        "video": "train/images/Basketball/basketball58/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 557,
+                "label": "jump"
+            },
+            {
+                "frame": 567,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 621
+    },
+    {
+        "video": "train/images/Basketball/basketball58/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 621
+    },
+    {
+        "video": "train/images/Basketball/basketball58/9",
+        "fps": 25,
+        "events": [],
+        "num_frames": 621
+    },
+    {
+        "video": "validation/images/Basketball/basketball22/0",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 765,
+                "label": "jump"
+            },
+            {
+                "frame": 781,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 886
+    },
+    {
+        "video": "validation/images/Basketball/basketball22/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 428,
+                "label": "jump"
+            },
+            {
+                "frame": 443,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 886
+    },
+    {
+        "video": "validation/images/Basketball/basketball22/2",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 187,
+                "label": "jump"
+            },
+            {
+                "frame": 198,
+                "label": "landing"
+            },
+            {
+                "frame": 794,
+                "label": "jump"
+            },
+            {
+                "frame": 809,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 886
+    },
+    {
+        "video": "validation/images/Basketball/basketball22/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 393,
+                "label": "jump"
+            },
+            {
+                "frame": 408,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 886
+    },
+    {
+        "video": "validation/images/Basketball/basketball22/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 285,
+                "label": "jump"
+            },
+            {
+                "frame": 291,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 886
+    },
+    {
+        "video": "validation/images/Basketball/basketball22/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 886
+    },
+    {
+        "video": "validation/images/Basketball/basketball22/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 342,
+                "label": "jump"
+            },
+            {
+                "frame": 357,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 886
+    },
+    {
+        "video": "validation/images/Basketball/basketball22/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 241,
+                "label": "jump"
+            },
+            {
+                "frame": 258,
+                "label": "landing"
+            },
+            {
+                "frame": 269,
+                "label": "jump"
+            },
+            {
+                "frame": 278,
+                "label": "landing"
+            },
+            {
+                "frame": 709,
+                "label": "jump"
+            },
+            {
+                "frame": 724,
+                "label": "landing"
+            },
+            {
+                "frame": 805,
+                "label": "jump"
+            },
+            {
+                "frame": 815,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 886
+    },
+    {
+        "video": "validation/images/Basketball/basketball22/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 394,
+                "label": "jump"
+            },
+            {
+                "frame": 409,
+                "label": "landing"
+            },
+            {
+                "frame": 432,
+                "label": "jump"
+            },
+            {
+                "frame": 443,
+                "label": "landing"
+            },
+            {
+                "frame": 715,
+                "label": "jump"
+            },
+            {
+                "frame": 726,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 886
+    },
+    {
+        "video": "validation/images/Basketball/basketball22/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 188,
+                "label": "jump"
+            },
+            {
+                "frame": 193,
+                "label": "landing"
+            },
+            {
+                "frame": 810,
+                "label": "jump"
+            },
+            {
+                "frame": 824,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 886
+    },
+    {
+        "video": "validation/images/Basketball/basketball16/0",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1162
+    },
+    {
+        "video": "validation/images/Basketball/basketball16/1",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1162
+    },
+    {
+        "video": "validation/images/Basketball/basketball16/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1162
+    },
+    {
+        "video": "validation/images/Basketball/basketball16/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1162
+    },
+    {
+        "video": "validation/images/Basketball/basketball16/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1162
+    },
+    {
+        "video": "validation/images/Basketball/basketball16/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1162
+    },
+    {
+        "video": "validation/images/Basketball/basketball16/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 6,
+                "label": "landing"
+            },
+            {
+                "frame": 831,
+                "label": "jump"
+            },
+            {
+                "frame": 843,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1162
+    },
+    {
+        "video": "validation/images/Basketball/basketball16/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 6,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1162
+    },
+    {
+        "video": "validation/images/Basketball/basketball16/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1162
+    },
+    {
+        "video": "validation/images/Basketball/basketball16/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 39,
+                "label": "jump"
+            },
+            {
+                "frame": 45,
+                "label": "landing"
+            },
+            {
+                "frame": 780,
+                "label": "jump"
+            },
+            {
+                "frame": 791,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1162
+    },
+    {
+        "video": "train/images/Basketball/basketball3/0",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 396,
+                "label": "jump"
+            },
+            {
+                "frame": 408,
+                "label": "landing"
+            },
+            {
+                "frame": 832,
+                "label": "jump"
+            },
+            {
+                "frame": 847,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1197
+    },
+    {
+        "video": "train/images/Basketball/basketball3/1",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1197
+    },
+    {
+        "video": "train/images/Basketball/basketball3/2",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 184,
+                "label": "jump"
+            },
+            {
+                "frame": 199,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1197
+    },
+    {
+        "video": "train/images/Basketball/basketball3/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 532,
+                "label": "jump"
+            },
+            {
+                "frame": 546,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1197
+    },
+    {
+        "video": "train/images/Basketball/basketball3/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1197
+    },
+    {
+        "video": "train/images/Basketball/basketball3/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1197
+    },
+    {
+        "video": "train/images/Basketball/basketball3/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 233,
+                "label": "jump"
+            },
+            {
+                "frame": 248,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1197
+    },
+    {
+        "video": "train/images/Basketball/basketball3/7",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1197
+    },
+    {
+        "video": "train/images/Basketball/basketball3/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 190,
+                "label": "jump"
+            },
+            {
+                "frame": 198,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1197
+    },
+    {
+        "video": "train/images/Basketball/basketball3/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 532,
+                "label": "jump"
+            },
+            {
+                "frame": 548,
+                "label": "landing"
+            },
+            {
+                "frame": 1096,
+                "label": "jump"
+            },
+            {
+                "frame": 1109,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1197
+    },
+    {
+        "video": "validation/images/Basketball/basketball34/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 238,
+                "label": "jump"
+            },
+            {
+                "frame": 253,
+                "label": "landing"
+            },
+            {
+                "frame": 1327,
+                "label": "jump"
+            },
+            {
+                "frame": 1342,
+                "label": "landing"
+            },
+            {
+                "frame": 1355,
+                "label": "jump"
+            },
+            {
+                "frame": 1368,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1401
+    },
+    {
+        "video": "validation/images/Basketball/basketball34/10",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 474,
+                "label": "jump"
+            },
+            {
+                "frame": 492,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1401
+    },
+    {
+        "video": "validation/images/Basketball/basketball34/2",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 694,
+                "label": "jump"
+            },
+            {
+                "frame": 710,
+                "label": "landing"
+            },
+            {
+                "frame": 1301,
+                "label": "jump"
+            },
+            {
+                "frame": 1317,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1401
+    },
+    {
+        "video": "validation/images/Basketball/basketball34/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 967,
+                "label": "jump"
+            },
+            {
+                "frame": 982,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1401
+    },
+    {
+        "video": "validation/images/Basketball/basketball34/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 1302,
+                "label": "jump"
+            },
+            {
+                "frame": 1321,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1401
+    },
+    {
+        "video": "validation/images/Basketball/basketball34/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1401
+    },
+    {
+        "video": "validation/images/Basketball/basketball34/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 699,
+                "label": "jump"
+            },
+            {
+                "frame": 712,
+                "label": "landing"
+            },
+            {
+                "frame": 968,
+                "label": "jump"
+            },
+            {
+                "frame": 980,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1401
+    },
+    {
+        "video": "validation/images/Basketball/basketball34/7",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1401
+    },
+    {
+        "video": "validation/images/Basketball/basketball34/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1401
+    },
+    {
+        "video": "validation/images/Basketball/basketball34/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 918,
+                "label": "jump"
+            },
+            {
+                "frame": 930,
+                "label": "landing"
+            },
+            {
+                "frame": 1330,
+                "label": "jump"
+            },
+            {
+                "frame": 1345,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1401
+    },
+    {
+        "video": "validation/images/Basketball/basketball17/0",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1161
+    },
+    {
+        "video": "validation/images/Basketball/basketball17/1",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1161
+    },
+    {
+        "video": "validation/images/Basketball/basketball17/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1161
+    },
+    {
+        "video": "validation/images/Basketball/basketball17/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 854,
+                "label": "jump"
+            },
+            {
+                "frame": 866,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1161
+    },
+    {
+        "video": "validation/images/Basketball/basketball17/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1161
+    },
+    {
+        "video": "validation/images/Basketball/basketball17/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 855,
+                "label": "jump"
+            },
+            {
+                "frame": 866,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1161
+    },
+    {
+        "video": "validation/images/Basketball/basketball17/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1161
+    },
+    {
+        "video": "validation/images/Basketball/basketball17/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 800,
+                "label": "jump"
+            },
+            {
+                "frame": 810,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1161
+    },
+    {
+        "video": "validation/images/Basketball/basketball17/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1161
+    },
+    {
+        "video": "validation/images/Basketball/basketball17/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 801,
+                "label": "jump"
+            },
+            {
+                "frame": 814,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1161
+    },
+    {
+        "video": "train/images/Basketball/basketball1/0",
+        "fps": 25,
+        "events": [],
+        "num_frames": 826
+    },
+    {
+        "video": "train/images/Basketball/basketball1/1",
+        "fps": 25,
+        "events": [],
+        "num_frames": 826
+    },
+    {
+        "video": "train/images/Basketball/basketball1/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 826
+    },
+    {
+        "video": "train/images/Basketball/basketball1/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 581,
+                "label": "jump"
+            },
+            {
+                "frame": 595,
+                "label": "landing"
+            },
+            {
+                "frame": 606,
+                "label": "jump"
+            },
+            {
+                "frame": 617,
+                "label": "landing"
+            },
+            {
+                "frame": 755,
+                "label": "jump"
+            },
+            {
+                "frame": 771,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 826
+    },
+    {
+        "video": "train/images/Basketball/basketball1/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 826
+    },
+    {
+        "video": "train/images/Basketball/basketball1/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 581,
+                "label": "jump"
+            },
+            {
+                "frame": 591,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 826
+    },
+    {
+        "video": "train/images/Basketball/basketball1/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 107,
+                "label": "jump"
+            },
+            {
+                "frame": 122,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 826
+    },
+    {
+        "video": "train/images/Basketball/basketball1/7",
+        "fps": 25,
+        "events": [],
+        "num_frames": 826
+    },
+    {
+        "video": "train/images/Basketball/basketball1/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 826
+    },
+    {
+        "video": "train/images/Basketball/basketball1/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 109,
+                "label": "jump"
+            },
+            {
+                "frame": 122,
+                "label": "landing"
+            },
+            {
+                "frame": 633,
+                "label": "jump"
+            },
+            {
+                "frame": 641,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 826
+    },
+    {
+        "video": "validation/images/Basketball/basketball23/0",
+        "fps": 25,
+        "events": [],
+        "num_frames": 550
+    },
+    {
+        "video": "validation/images/Basketball/basketball23/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 237,
+                "label": "jump"
+            },
+            {
+                "frame": 245,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 550
+    },
+    {
+        "video": "validation/images/Basketball/basketball23/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 550
+    },
+    {
+        "video": "validation/images/Basketball/basketball23/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 550
+    },
+    {
+        "video": "validation/images/Basketball/basketball23/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 550
+    },
+    {
+        "video": "validation/images/Basketball/basketball23/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 550
+    },
+    {
+        "video": "validation/images/Basketball/basketball23/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 550
+    },
+    {
+        "video": "validation/images/Basketball/basketball23/7",
+        "fps": 25,
+        "events": [],
+        "num_frames": 550
+    },
+    {
+        "video": "validation/images/Basketball/basketball23/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 21,
+                "label": "jump"
+            },
+            {
+                "frame": 33,
+                "label": "landing"
+            },
+            {
+                "frame": 468,
+                "label": "jump"
+            },
+            {
+                "frame": 479,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 550
+    },
+    {
+        "video": "validation/images/Basketball/basketball23/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 470,
+                "label": "jump"
+            },
+            {
+                "frame": 481,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 550
+    },
+    {
+        "video": "train/images/Basketball/basketball5/0",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 1422,
+                "label": "jump"
+            },
+            {
+                "frame": 1438,
+                "label": "landing"
+            },
+            {
+                "frame": 1533,
+                "label": "jump"
+            },
+            {
+                "frame": 1545,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1825
+    },
+    {
+        "video": "train/images/Basketball/basketball5/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 1540,
+                "label": "jump"
+            },
+            {
+                "frame": 1554,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1825
+    },
+    {
+        "video": "train/images/Basketball/basketball5/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1825
+    },
+    {
+        "video": "train/images/Basketball/basketball5/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 299,
+                "label": "jump"
+            },
+            {
+                "frame": 316,
+                "label": "landing"
+            },
+            {
+                "frame": 342,
+                "label": "jump"
+            },
+            {
+                "frame": 351,
+                "label": "landing"
+            },
+            {
+                "frame": 1342,
+                "label": "jump"
+            },
+            {
+                "frame": 1355,
+                "label": "landing"
+            },
+            {
+                "frame": 1518,
+                "label": "jump"
+            },
+            {
+                "frame": 1533,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1825
+    },
+    {
+        "video": "train/images/Basketball/basketball5/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 837,
+                "label": "jump"
+            },
+            {
+                "frame": 853,
+                "label": "landing"
+            },
+            {
+                "frame": 1271,
+                "label": "jump"
+            },
+            {
+                "frame": 1280,
+                "label": "landing"
+            },
+            {
+                "frame": 1393,
+                "label": "jump"
+            },
+            {
+                "frame": 1408,
+                "label": "landing"
+            },
+            {
+                "frame": 1559,
+                "label": "jump"
+            },
+            {
+                "frame": 1574,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1825
+    },
+    {
+        "video": "train/images/Basketball/basketball5/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 339,
+                "label": "jump"
+            },
+            {
+                "frame": 351,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1825
+    },
+    {
+        "video": "train/images/Basketball/basketball5/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 488,
+                "label": "jump"
+            },
+            {
+                "frame": 503,
+                "label": "landing"
+            },
+            {
+                "frame": 1394,
+                "label": "jump"
+            },
+            {
+                "frame": 1407,
+                "label": "landing"
+            },
+            {
+                "frame": 1562,
+                "label": "jump"
+            },
+            {
+                "frame": 1575,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1825
+    },
+    {
+        "video": "train/images/Basketball/basketball5/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 844,
+                "label": "jump"
+            },
+            {
+                "frame": 849,
+                "label": "landing"
+            },
+            {
+                "frame": 1269,
+                "label": "jump"
+            },
+            {
+                "frame": 1284,
+                "label": "landing"
+            },
+            {
+                "frame": 1426,
+                "label": "jump"
+            },
+            {
+                "frame": 1434,
+                "label": "landing"
+            },
+            {
+                "frame": 1715,
+                "label": "jump"
+            },
+            {
+                "frame": 1724,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1825
+    },
+    {
+        "video": "train/images/Basketball/basketball5/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1825
+    },
+    {
+        "video": "train/images/Basketball/basketball5/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 297,
+                "label": "jump"
+            },
+            {
+                "frame": 314,
+                "label": "landing"
+            },
+            {
+                "frame": 1267,
+                "label": "jump"
+            },
+            {
+                "frame": 1282,
+                "label": "landing"
+            },
+            {
+                "frame": 1716,
+                "label": "jump"
+            },
+            {
+                "frame": 1727,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1825
+    },
+    {
+        "video": "validation/images/Basketball/basketball18/0",
+        "fps": 25,
+        "events": [],
+        "num_frames": 594
+    },
+    {
+        "video": "validation/images/Basketball/basketball18/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 527,
+                "label": "jump"
+            },
+            {
+                "frame": 542,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 594
+    },
+    {
+        "video": "validation/images/Basketball/basketball18/2",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 541,
+                "label": "jump"
+            },
+            {
+                "frame": 550,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 594
+    },
+    {
+        "video": "validation/images/Basketball/basketball18/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 296,
+                "label": "jump"
+            },
+            {
+                "frame": 309,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 594
+    },
+    {
+        "video": "validation/images/Basketball/basketball18/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 479,
+                "label": "jump"
+            },
+            {
+                "frame": 485,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 594
+    },
+    {
+        "video": "validation/images/Basketball/basketball18/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 326,
+                "label": "jump"
+            },
+            {
+                "frame": 475,
+                "label": "landing"
+            },
+            {
+                "frame": 339,
+                "label": "jump"
+            },
+            {
+                "frame": 489,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 594
+    },
+    {
+        "video": "validation/images/Basketball/basketball18/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 594
+    },
+    {
+        "video": "validation/images/Basketball/basketball18/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 295,
+                "label": "jump"
+            },
+            {
+                "frame": 308,
+                "label": "landing"
+            },
+            {
+                "frame": 330,
+                "label": "jump"
+            },
+            {
+                "frame": 342,
+                "label": "landing"
+            },
+            {
+                "frame": 530,
+                "label": "jump"
+            },
+            {
+                "frame": 542,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 594
+    },
+    {
+        "video": "validation/images/Basketball/basketball18/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 594
+    },
+    {
+        "video": "validation/images/Basketball/basketball18/9",
+        "fps": 25,
+        "events": [],
+        "num_frames": 594
+    },
+    {
+        "video": "test/images/Basketball/basketball44/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 309,
+                "label": "jump"
+            },
+            {
+                "frame": 324,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 544
+    },
+    {
+        "video": "test/images/Basketball/basketball44/10",
+        "fps": 25,
+        "events": [],
+        "num_frames": 544
+    },
+    {
+        "video": "test/images/Basketball/basketball44/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 544
+    },
+    {
+        "video": "test/images/Basketball/basketball44/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 544
+    },
+    {
+        "video": "test/images/Basketball/basketball44/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 544
+    },
+    {
+        "video": "test/images/Basketball/basketball44/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 544
+    },
+    {
+        "video": "test/images/Basketball/basketball44/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 544
+    },
+    {
+        "video": "test/images/Basketball/basketball44/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 311,
+                "label": "jump"
+            },
+            {
+                "frame": 320,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 544
+    },
+    {
+        "video": "test/images/Basketball/basketball44/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 544
+    },
+    {
+        "video": "test/images/Basketball/basketball44/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 364,
+                "label": "jump"
+            },
+            {
+                "frame": 373,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 544
+    },
+    {
+        "video": "validation/images/Basketball/basketball19/0",
+        "fps": 25,
+        "events": [],
+        "num_frames": 707
+    },
+    {
+        "video": "validation/images/Basketball/basketball19/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 97,
+                "label": "jump"
+            },
+            {
+                "frame": 110,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 707
+    },
+    {
+        "video": "validation/images/Basketball/basketball19/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 707
+    },
+    {
+        "video": "validation/images/Basketball/basketball19/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 707
+    },
+    {
+        "video": "validation/images/Basketball/basketball19/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 155,
+                "label": "jump"
+            },
+            {
+                "frame": 164,
+                "label": "landing"
+            },
+            {
+                "frame": 212,
+                "label": "jump"
+            },
+            {
+                "frame": 235,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 707
+    },
+    {
+        "video": "validation/images/Basketball/basketball19/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 615,
+                "label": "jump"
+            },
+            {
+                "frame": 629,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 707
+    },
+    {
+        "video": "validation/images/Basketball/basketball19/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 707
+    },
+    {
+        "video": "validation/images/Basketball/basketball19/7",
+        "fps": 25,
+        "events": [],
+        "num_frames": 707
+    },
+    {
+        "video": "validation/images/Basketball/basketball19/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 101,
+                "label": "jump"
+            },
+            {
+                "frame": 113,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 707
+    },
+    {
+        "video": "validation/images/Basketball/basketball19/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 155,
+                "label": "jump"
+            },
+            {
+                "frame": 159,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 707
+    },
+    {
+        "video": "train/images/Basketball/basketball50/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 220,
+                "label": "jump"
+            },
+            {
+                "frame": 232,
+                "label": "landing"
+            },
+            {
+                "frame": 526,
+                "label": "jump"
+            },
+            {
+                "frame": 544,
+                "label": "landing"
+            },
+            {
+                "frame": 3250,
+                "label": "jump"
+            },
+            {
+                "frame": 3260,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 3676
+    },
+    {
+        "video": "train/images/Basketball/basketball50/10",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 520,
+                "label": "jump"
+            },
+            {
+                "frame": 535,
+                "label": "landing"
+            },
+            {
+                "frame": 1131,
+                "label": "jump"
+            },
+            {
+                "frame": 1148,
+                "label": "landing"
+            },
+            {
+                "frame": 2649,
+                "label": "jump"
+            },
+            {
+                "frame": 2656,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 3676
+    },
+    {
+        "video": "train/images/Basketball/basketball50/2",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 569,
+                "label": "jump"
+            },
+            {
+                "frame": 582,
+                "label": "landing"
+            },
+            {
+                "frame": 1025,
+                "label": "jump"
+            },
+            {
+                "frame": 1037,
+                "label": "landing"
+            },
+            {
+                "frame": 3238,
+                "label": "jump"
+            },
+            {
+                "frame": 3244,
+                "label": "landing"
+            },
+            {
+                "frame": 3336,
+                "label": "jump"
+            },
+            {
+                "frame": 3345,
+                "label": "landing"
+            },
+            {
+                "frame": 3351,
+                "label": "jump"
+            },
+            {
+                "frame": 3360,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 3676
+    },
+    {
+        "video": "train/images/Basketball/basketball50/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 573,
+                "label": "jump"
+            },
+            {
+                "frame": 583,
+                "label": "landing"
+            },
+            {
+                "frame": 791,
+                "label": "jump"
+            },
+            {
+                "frame": 799,
+                "label": "landing"
+            },
+            {
+                "frame": 1127,
+                "label": "jump"
+            },
+            {
+                "frame": 1142,
+                "label": "landing"
+            },
+            {
+                "frame": 1356,
+                "label": "jump"
+            },
+            {
+                "frame": 1365,
+                "label": "landing"
+            },
+            {
+                "frame": 1896,
+                "label": "jump"
+            },
+            {
+                "frame": 1908,
+                "label": "landing"
+            },
+            {
+                "frame": 3289,
+                "label": "jump"
+            },
+            {
+                "frame": 3301,
+                "label": "landing"
+            },
+            {
+                "frame": 3617,
+                "label": "jump"
+            },
+            {
+                "frame": 3633,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 3676
+    },
+    {
+        "video": "train/images/Basketball/basketball50/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 1351,
+                "label": "jump"
+            },
+            {
+                "frame": 1365,
+                "label": "landing"
+            },
+            {
+                "frame": 2138,
+                "label": "jump"
+            },
+            {
+                "frame": 2151,
+                "label": "landing"
+            },
+            {
+                "frame": 3295,
+                "label": "jump"
+            },
+            {
+                "frame": 3304,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 3676
+    },
+    {
+        "video": "train/images/Basketball/basketball50/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 1943,
+                "label": "jump"
+            },
+            {
+                "frame": 1958,
+                "label": "landing"
+            },
+            {
+                "frame": 2061,
+                "label": "jump"
+            },
+            {
+                "frame": 2076,
+                "label": "landing"
+            },
+            {
+                "frame": 2135,
+                "label": "jump"
+            },
+            {
+                "frame": 2150,
+                "label": "landing"
+            },
+            {
+                "frame": 2853,
+                "label": "jump"
+            },
+            {
+                "frame": 2866,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 3676
+    },
+    {
+        "video": "train/images/Basketball/basketball50/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 1945,
+                "label": "jump"
+            },
+            {
+                "frame": 1964,
+                "label": "landing"
+            },
+            {
+                "frame": 2647,
+                "label": "jump"
+            },
+            {
+                "frame": 2664,
+                "label": "landing"
+            },
+            {
+                "frame": 2678,
+                "label": "jump"
+            },
+            {
+                "frame": 2693,
+                "label": "landing"
+            },
+            {
+                "frame": 2856,
+                "label": "jump"
+            },
+            {
+                "frame": 2866,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 3676
+    },
+    {
+        "video": "train/images/Basketball/basketball50/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 814,
+                "label": "jump"
+            },
+            {
+                "frame": 822,
+                "label": "landing"
+            },
+            {
+                "frame": 1155,
+                "label": "jump"
+            },
+            {
+                "frame": 1169,
+                "label": "landing"
+            },
+            {
+                "frame": 1411,
+                "label": "jump"
+            },
+            {
+                "frame": 1422,
+                "label": "landing"
+            },
+            {
+                "frame": 2087,
+                "label": "jump"
+            },
+            {
+                "frame": 2094,
+                "label": "landing"
+            },
+            {
+                "frame": 3338,
+                "label": "jump"
+            },
+            {
+                "frame": 3345,
+                "label": "landing"
+            },
+            {
+                "frame": 3377,
+                "label": "jump"
+            },
+            {
+                "frame": 3388,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 3676
+    },
+    {
+        "video": "train/images/Basketball/basketball50/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 221,
+                "label": "jump"
+            },
+            {
+                "frame": 230,
+                "label": "landing"
+            },
+            {
+                "frame": 1900,
+                "label": "jump"
+            },
+            {
+                "frame": 1909,
+                "label": "landing"
+            },
+            {
+                "frame": 2396,
+                "label": "jump"
+            },
+            {
+                "frame": 2408,
+                "label": "landing"
+            },
+            {
+                "frame": 2680,
+                "label": "jump"
+            },
+            {
+                "frame": 2693,
+                "label": "landing"
+            },
+            {
+                "frame": 3337,
+                "label": "jump"
+            },
+            {
+                "frame": 3344,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 3676
+    },
+    {
+        "video": "train/images/Basketball/basketball50/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 496,
+                "label": "jump"
+            },
+            {
+                "frame": 508,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 3676
+    },
+    {
+        "video": "test/images/Basketball/basketball27/0",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 422,
+                "label": "jump"
+            },
+            {
+                "frame": 431,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball27/1",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball27/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball27/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball27/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 963,
+                "label": "jump"
+            },
+            {
+                "frame": 973,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball27/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 203,
+                "label": "jump"
+            },
+            {
+                "frame": 216,
+                "label": "landing"
+            },
+            {
+                "frame": 229,
+                "label": "jump"
+            },
+            {
+                "frame": 241,
+                "label": "landing"
+            },
+            {
+                "frame": 251,
+                "label": "jump"
+            },
+            {
+                "frame": 261,
+                "label": "landing"
+            },
+            {
+                "frame": 529,
+                "label": "jump"
+            },
+            {
+                "frame": 537,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball27/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 252,
+                "label": "jump"
+            },
+            {
+                "frame": 261,
+                "label": "landing"
+            },
+            {
+                "frame": 433,
+                "label": "jump"
+            },
+            {
+                "frame": 445,
+                "label": "landing"
+            },
+            {
+                "frame": 487,
+                "label": "jump"
+            },
+            {
+                "frame": 498,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball27/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 962,
+                "label": "jump"
+            },
+            {
+                "frame": 978,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball27/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball27/9",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball43/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 767,
+                "label": "jump"
+            },
+            {
+                "frame": 786,
+                "label": "landing"
+            },
+            {
+                "frame": 811,
+                "label": "jump"
+            },
+            {
+                "frame": 828,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball43/10",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 812,
+                "label": "jump"
+            },
+            {
+                "frame": 821,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball43/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball43/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 957,
+                "label": "jump"
+            },
+            {
+                "frame": 963,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball43/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball43/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball43/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball43/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 815,
+                "label": "jump"
+            },
+            {
+                "frame": 827,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball43/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 515,
+                "label": "jump"
+            },
+            {
+                "frame": 531,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball43/9",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "train/images/Basketball/basketball53/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 333,
+                "label": "jump"
+            },
+            {
+                "frame": 353,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball53/10",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 300,
+                "label": "jump"
+            },
+            {
+                "frame": 316,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball53/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball53/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball53/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball53/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball53/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball53/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 581,
+                "label": "jump"
+            },
+            {
+                "frame": 591,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball53/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball53/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 306,
+                "label": "jump"
+            },
+            {
+                "frame": 316,
+                "label": "landing"
+            },
+            {
+                "frame": 797,
+                "label": "jump"
+            },
+            {
+                "frame": 810,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 875
+    },
+    {
+        "video": "test/images/Basketball/basketball24/0",
+        "fps": 25,
+        "events": [],
+        "num_frames": 632
+    },
+    {
+        "video": "test/images/Basketball/basketball24/1",
+        "fps": 25,
+        "events": [],
+        "num_frames": 632
+    },
+    {
+        "video": "test/images/Basketball/basketball24/2",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 304,
+                "label": "jump"
+            },
+            {
+                "frame": 315,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 632
+    },
+    {
+        "video": "test/images/Basketball/basketball24/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 632
+    },
+    {
+        "video": "test/images/Basketball/basketball24/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 241,
+                "label": "jump"
+            },
+            {
+                "frame": 255,
+                "label": "landing"
+            },
+            {
+                "frame": 533,
+                "label": "jump"
+            },
+            {
+                "frame": 545,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 632
+    },
+    {
+        "video": "test/images/Basketball/basketball24/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 532,
+                "label": "jump"
+            },
+            {
+                "frame": 543,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 632
+    },
+    {
+        "video": "test/images/Basketball/basketball24/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 247,
+                "label": "jump"
+            },
+            {
+                "frame": 256,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 632
+    },
+    {
+        "video": "test/images/Basketball/basketball24/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 291,
+                "label": "jump"
+            },
+            {
+                "frame": 300,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 632
+    },
+    {
+        "video": "test/images/Basketball/basketball24/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 632
+    },
+    {
+        "video": "test/images/Basketball/basketball24/9",
+        "fps": 25,
+        "events": [],
+        "num_frames": 632
+    },
+    {
+        "video": "train/images/Basketball/basketball11/0",
+        "fps": 25,
+        "events": [],
+        "num_frames": 726
+    },
+    {
+        "video": "train/images/Basketball/basketball11/1",
+        "fps": 25,
+        "events": [],
+        "num_frames": 726
+    },
+    {
+        "video": "train/images/Basketball/basketball11/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 726
+    },
+    {
+        "video": "train/images/Basketball/basketball11/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 726
+    },
+    {
+        "video": "train/images/Basketball/basketball11/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 726
+    },
+    {
+        "video": "train/images/Basketball/basketball11/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 726
+    },
+    {
+        "video": "train/images/Basketball/basketball11/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 7,
+                "label": "jump"
+            },
+            {
+                "frame": 22,
+                "label": "landing"
+            },
+            {
+                "frame": 255,
+                "label": "jump"
+            },
+            {
+                "frame": 267,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 726
+    },
+    {
+        "video": "train/images/Basketball/basketball11/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 618,
+                "label": "jump"
+            },
+            {
+                "frame": 627,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 726
+    },
+    {
+        "video": "train/images/Basketball/basketball11/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 726
+    },
+    {
+        "video": "train/images/Basketball/basketball11/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 5,
+                "label": "jump"
+            },
+            {
+                "frame": 23,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 726
+    },
+    {
+        "video": "validation/images/Basketball/basketball35/1",
+        "fps": 25,
+        "events": [],
+        "num_frames": 726
+    },
+    {
+        "video": "validation/images/Basketball/basketball35/10",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 662,
+                "label": "jump"
+            },
+            {
+                "frame": 677,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 726
+    },
+    {
+        "video": "validation/images/Basketball/basketball35/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 726
+    },
+    {
+        "video": "validation/images/Basketball/basketball35/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 449,
+                "label": "jump"
+            },
+            {
+                "frame": 466,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 726
+    },
+    {
+        "video": "validation/images/Basketball/basketball35/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 447,
+                "label": "jump"
+            },
+            {
+                "frame": 464,
+                "label": "landing"
+            },
+            {
+                "frame": 476,
+                "label": "jump"
+            },
+            {
+                "frame": 488,
+                "label": "landing"
+            },
+            {
+                "frame": 664,
+                "label": "jump"
+            },
+            {
+                "frame": 681,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 726
+    },
+    {
+        "video": "validation/images/Basketball/basketball35/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 726
+    },
+    {
+        "video": "validation/images/Basketball/basketball35/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 429,
+                "label": "jump"
+            },
+            {
+                "frame": 445,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 726
+    },
+    {
+        "video": "validation/images/Basketball/basketball35/7",
+        "fps": 25,
+        "events": [],
+        "num_frames": 726
+    },
+    {
+        "video": "validation/images/Basketball/basketball35/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 426,
+                "label": "jump"
+            },
+            {
+                "frame": 441,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 726
+    },
+    {
+        "video": "validation/images/Basketball/basketball35/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 615,
+                "label": "jump"
+            },
+            {
+                "frame": 625,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 726
+    },
+    {
+        "video": "train/images/Basketball/basketball51/1",
+        "fps": 25,
+        "events": [],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball51/10",
+        "fps": 25,
+        "events": [],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball51/2",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 203,
+                "label": "jump"
+            },
+            {
+                "frame": 217,
+                "label": "landing"
+            },
+            {
+                "frame": 757,
+                "label": "jump"
+            },
+            {
+                "frame": 768,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball51/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 157,
+                "label": "jump"
+            },
+            {
+                "frame": 171,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball51/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball51/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 757,
+                "label": "jump"
+            },
+            {
+                "frame": 770,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball51/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball51/7",
+        "fps": 25,
+        "events": [],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball51/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 190,
+                "label": "jump"
+            },
+            {
+                "frame": 207,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball51/9",
+        "fps": 25,
+        "events": [],
+        "num_frames": 875
+    },
+    {
+        "video": "train/images/Basketball/basketball2/0",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1176
+    },
+    {
+        "video": "train/images/Basketball/basketball2/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 763,
+                "label": "jump"
+            },
+            {
+                "frame": 777,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1176
+    },
+    {
+        "video": "train/images/Basketball/basketball2/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1176
+    },
+    {
+        "video": "train/images/Basketball/basketball2/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1176
+    },
+    {
+        "video": "train/images/Basketball/basketball2/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 763,
+                "label": "jump"
+            },
+            {
+                "frame": 773,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1176
+    },
+    {
+        "video": "train/images/Basketball/basketball2/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1176
+    },
+    {
+        "video": "train/images/Basketball/basketball2/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1176
+    },
+    {
+        "video": "train/images/Basketball/basketball2/7",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1176
+    },
+    {
+        "video": "train/images/Basketball/basketball2/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 203,
+                "label": "jump"
+            },
+            {
+                "frame": 216,
+                "label": "landing"
+            },
+            {
+                "frame": 1090,
+                "label": "jump"
+            },
+            {
+                "frame": 1102,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1176
+    },
+    {
+        "video": "train/images/Basketball/basketball2/9",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1176
+    },
+    {
+        "video": "test/images/Basketball/basketball26/0",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 414,
+                "label": "jump"
+            },
+            {
+                "frame": 424,
+                "label": "landing"
+            },
+            {
+                "frame": 436,
+                "label": "jump"
+            },
+            {
+                "frame": 446,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 824
+    },
+    {
+        "video": "test/images/Basketball/basketball26/1",
+        "fps": 25,
+        "events": [],
+        "num_frames": 824
+    },
+    {
+        "video": "test/images/Basketball/basketball26/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 824
+    },
+    {
+        "video": "test/images/Basketball/basketball26/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 824
+    },
+    {
+        "video": "test/images/Basketball/basketball26/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 824
+    },
+    {
+        "video": "test/images/Basketball/basketball26/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 824
+    },
+    {
+        "video": "test/images/Basketball/basketball26/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 643,
+                "label": "jump"
+            },
+            {
+                "frame": 660,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 824
+    },
+    {
+        "video": "test/images/Basketball/basketball26/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 575,
+                "label": "jump"
+            },
+            {
+                "frame": 588,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 824
+    },
+    {
+        "video": "test/images/Basketball/basketball26/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 418,
+                "label": "jump"
+            },
+            {
+                "frame": 428,
+                "label": "landing"
+            },
+            {
+                "frame": 613,
+                "label": "jump"
+            },
+            {
+                "frame": 623,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 824
+    },
+    {
+        "video": "test/images/Basketball/basketball26/9",
+        "fps": 25,
+        "events": [],
+        "num_frames": 824
+    },
+    {
+        "video": "test/images/Basketball/basketball30/0",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball30/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 379,
+                "label": "jump"
+            },
+            {
+                "frame": 393,
+                "label": "landing"
+            },
+            {
+                "frame": 918,
+                "label": "jump"
+            },
+            {
+                "frame": 932,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball30/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball30/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 354,
+                "label": "jump"
+            },
+            {
+                "frame": 366,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball30/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball30/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball30/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball30/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 431,
+                "label": "jump"
+            },
+            {
+                "frame": 445,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball30/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 920,
+                "label": "jump"
+            },
+            {
+                "frame": 932,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1000
+    },
+    {
+        "video": "test/images/Basketball/basketball30/9",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1000
+    },
+    {
+        "video": "validation/images/Basketball/basketball32/1",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1126
+    },
+    {
+        "video": "validation/images/Basketball/basketball32/10",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 902,
+                "label": "jump"
+            },
+            {
+                "frame": 910,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1126
+    },
+    {
+        "video": "validation/images/Basketball/basketball32/2",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 853,
+                "label": "jump"
+            },
+            {
+                "frame": 866,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1126
+    },
+    {
+        "video": "validation/images/Basketball/basketball32/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 360,
+                "label": "jump"
+            },
+            {
+                "frame": 378,
+                "label": "landing"
+            },
+            {
+                "frame": 1059,
+                "label": "jump"
+            },
+            {
+                "frame": 1067,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1126
+    },
+    {
+        "video": "validation/images/Basketball/basketball32/4",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 1051,
+                "label": "jump"
+            },
+            {
+                "frame": 1063,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1126
+    },
+    {
+        "video": "validation/images/Basketball/basketball32/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 852,
+                "label": "jump"
+            },
+            {
+                "frame": 863,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1126
+    },
+    {
+        "video": "validation/images/Basketball/basketball32/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1126
+    },
+    {
+        "video": "validation/images/Basketball/basketball32/7",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1126
+    },
+    {
+        "video": "validation/images/Basketball/basketball32/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 38,
+                "label": "jump"
+            },
+            {
+                "frame": 55,
+                "label": "landing"
+            },
+            {
+                "frame": 318,
+                "label": "jump"
+            },
+            {
+                "frame": 332,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1126
+    },
+    {
+        "video": "validation/images/Basketball/basketball32/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 41,
+                "label": "jump"
+            },
+            {
+                "frame": 59,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1126
+    },
+    {
+        "video": "train/images/Basketball/basketball56/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 1061,
+                "label": "jump"
+            },
+            {
+                "frame": 1071,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1376
+    },
+    {
+        "video": "train/images/Basketball/basketball56/10",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 433,
+                "label": "jump"
+            },
+            {
+                "frame": 442,
+                "label": "landing"
+            },
+            {
+                "frame": 689,
+                "label": "jump"
+            },
+            {
+                "frame": 704,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1376
+    },
+    {
+        "video": "train/images/Basketball/basketball56/2",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 736,
+                "label": "jump"
+            },
+            {
+                "frame": 752,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1376
+    },
+    {
+        "video": "train/images/Basketball/basketball56/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1376
+    },
+    {
+        "video": "train/images/Basketball/basketball56/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 1376
+    },
+    {
+        "video": "train/images/Basketball/basketball56/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 740,
+                "label": "jump"
+            },
+            {
+                "frame": 754,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1376
+    },
+    {
+        "video": "train/images/Basketball/basketball56/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 1143,
+                "label": "jump"
+            },
+            {
+                "frame": 1152,
+                "label": "landing"
+            },
+            {
+                "frame": 1321,
+                "label": "jump"
+            },
+            {
+                "frame": 1338,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1376
+    },
+    {
+        "video": "train/images/Basketball/basketball56/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 741,
+                "label": "jump"
+            },
+            {
+                "frame": 754,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1376
+    },
+    {
+        "video": "train/images/Basketball/basketball56/8",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 693,
+                "label": "jump"
+            },
+            {
+                "frame": 699,
+                "label": "landing"
+            },
+            {
+                "frame": 1140,
+                "label": "jump"
+            },
+            {
+                "frame": 1148,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1376
+    },
+    {
+        "video": "train/images/Basketball/basketball56/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 1322,
+                "label": "jump"
+            },
+            {
+                "frame": 1339,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 1376
+    },
+    {
+        "video": "test/images/Basketball/basketball45/1",
+        "fps": 25,
+        "events": [],
+        "num_frames": 726
+    },
+    {
+        "video": "test/images/Basketball/basketball45/10",
+        "fps": 25,
+        "events": [],
+        "num_frames": 726
+    },
+    {
+        "video": "test/images/Basketball/basketball45/2",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 654,
+                "label": "jump"
+            },
+            {
+                "frame": 668,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 726
+    },
+    {
+        "video": "test/images/Basketball/basketball45/3",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 445,
+                "label": "jump"
+            },
+            {
+                "frame": 456,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 726
+    },
+    {
+        "video": "test/images/Basketball/basketball45/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 726
+    },
+    {
+        "video": "test/images/Basketball/basketball45/5",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 517,
+                "label": "jump"
+            },
+            {
+                "frame": 526,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 726
+    },
+    {
+        "video": "test/images/Basketball/basketball45/6",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 652,
+                "label": "jump"
+            },
+            {
+                "frame": 668,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 726
+    },
+    {
+        "video": "test/images/Basketball/basketball45/7",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 626,
+                "label": "jump"
+            },
+            {
+                "frame": 637,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 726
+    },
+    {
+        "video": "test/images/Basketball/basketball45/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 726
+    },
+    {
+        "video": "test/images/Basketball/basketball45/9",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 653,
+                "label": "jump"
+            },
+            {
+                "frame": 670,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 726
+    },
+    {
+        "video": "train/images/Basketball/basketball55/1",
+        "fps": 25,
+        "events": [
+            {
+                "frame": 433,
+                "label": "jump"
+            },
+            {
+                "frame": 448,
+                "label": "landing"
+            }
+        ],
+        "num_frames": 593
+    },
+    {
+        "video": "train/images/Basketball/basketball55/10",
+        "fps": 25,
+        "events": [],
+        "num_frames": 593
+    },
+    {
+        "video": "train/images/Basketball/basketball55/2",
+        "fps": 25,
+        "events": [],
+        "num_frames": 593
+    },
+    {
+        "video": "train/images/Basketball/basketball55/3",
+        "fps": 25,
+        "events": [],
+        "num_frames": 593
+    },
+    {
+        "video": "train/images/Basketball/basketball55/4",
+        "fps": 25,
+        "events": [],
+        "num_frames": 593
+    },
+    {
+        "video": "train/images/Basketball/basketball55/5",
+        "fps": 25,
+        "events": [],
+        "num_frames": 593
+    },
+    {
+        "video": "train/images/Basketball/basketball55/6",
+        "fps": 25,
+        "events": [],
+        "num_frames": 593
+    },
+    {
+        "video": "train/images/Basketball/basketball55/7",
+        "fps": 25,
+        "events": [],
+        "num_frames": 593
+    },
+    {
+        "video": "train/images/Basketball/basketball55/8",
+        "fps": 25,
+        "events": [],
+        "num_frames": 593
+    },
+    {
+        "video": "train/images/Basketball/basketball55/9",
+        "fps": 25,
+        "events": [],
+        "num_frames": 593
+    }
+]
