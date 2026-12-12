@@ -10,7 +10,7 @@ For qualitative visualizations, ablation studies, and full benchmark results, pl
 
 ```bash
 # Clone the repository
-git clone [https://github.com/noambsf/PoseConvSpot.git](https://github.com/noambsf/PoseConvSpot.git)
+git clone https://github.com/Noambsf/PoseConvSpot.git
 cd PoseConvSpot
 
 # Create and activate a virtual environment (Conda can also be used)
